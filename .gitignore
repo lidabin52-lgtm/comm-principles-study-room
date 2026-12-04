@@ -1,0 +1,14 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 依赖与构建（本项目为单文件产物，无需构建，预留）
+node_modules/
+dist/
+*.log
+
+# 本地临时文件
+*.tmp
+.tmp-tool-results/
