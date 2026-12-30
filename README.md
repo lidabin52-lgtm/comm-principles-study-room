@@ -72,7 +72,7 @@
 ```
 index.html             单文件站点（数据内联）
 qbank/p-01..19.jpg     原卷 19 页（150 dpi，整页对照用）
-qimg/qNNN_1.jpg        按题切片，110 题共 127 张（17 题跨页拆两段）
+qimg/qNNN_1.jpg        按题切片，110 题共 119 张（9 题跨页拆两段）
 legacy/index-v1.0.html 2026-12 旧版（豆包 app builder 产物，仅留档）
 README.md
 BASELINE.md            项目基准：数据来源、统计口径、修改规则
