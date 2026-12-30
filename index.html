@@ -947,7 +947,7 @@ function render(keepScroll){
   app.innerHTML = html;
 
   // 导航高亮
-  const navKey = {overview:'overview',m:'overview',bank:'bank',formulas:'formulas',
+  const navKey = {overview:'overview',m:'overview',dist:'dist',erf:'erf',bank:'bank',formulas:'formulas',
     glossary:'glossary',wrong:'wrong',manage:'manage',sync:'sync'}[r.view]||'overview';
   document.querySelectorAll('#nav a').forEach(a=>{
     a.classList.toggle('on', a.getAttribute('href')==='#/'+navKey);
